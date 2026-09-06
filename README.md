@@ -5,7 +5,14 @@
 ###
 
 # 💫 About Me:
-🔭 I'm an undergraduate at FPT University HCMC.<br>🌱 I’m currently learning Japanese, Java and web/app development<br>⚡ I love music, coding, manga and anime.
+Software Engineering undergraduate at FPT University HCMC.
+
+I'm interested in backend and application development, with hands-on experience
+building team-based systems using Java/Spring Boot, Flutter, React, Firebase,
+and relational databases.
+
+Currently, I'm focusing on strengthening my software engineering fundamentals
+and building smaller projects with clearer architecture and ownership.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/truonglehuyhoang) 
